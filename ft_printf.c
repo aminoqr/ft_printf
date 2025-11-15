@@ -6,7 +6,7 @@
 /*   By: aasylbye <aasylbye@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:38:46 by aasylbye          #+#    #+#             */
-/*   Updated: 2025/10/17 21:48:50 by aasylbye         ###   ########.fr       */
+/*   Updated: 2025/10/19 17:00:00 by aasylbye         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,10 +29,12 @@ int	ft_printf(const char *format, ...)
 			count++;
 			i++;
 		}
-		i++;
-		format_checker(format[i], args);
-		count++;
-		i++;
+		if (format[i] == '%' && format[i + 1])
+		{
+			i++;
+			count += format_checker(format[i], args);
+			i++;
+		}
 	}
 	return (count);
 }

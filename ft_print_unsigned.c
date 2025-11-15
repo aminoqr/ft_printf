@@ -6,7 +6,7 @@
 /*   By: aasylbye <aasylbye@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 20:42:16 by aasylbye          #+#    #+#             */
-/*   Updated: 2025/10/17 20:59:48 by aasylbye         ###   ########.fr       */
+/*   Updated: 2025/10/19 17:40:29 by aasylbye         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,9 @@ int	nbr_length(unsigned int n)
 	int	len;
 
 	len = 0;
-	while (n != 0)
+	if (n == 0)
+		len++;
+	while (n > 0)
 	{
 		n /= 10;
 		len++;

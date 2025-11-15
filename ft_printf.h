@@ -6,7 +6,7 @@
 /*   By: aasylbye <aasylbye@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:55:03 by aasylbye          #+#    #+#             */
-/*   Updated: 2025/10/17 21:37:49 by aasylbye         ###   ########.fr       */
+/*   Updated: 2025/10/19 16:49:17 by aasylbye         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@
 # include <unistd.h>
 # include <stdarg.h>
 
-void	format_checker(char	c, va_list args);
+int	format_checker(char c, va_list args);
 int	ft_print_char(char c);
 int	ft_print_hex(unsigned int n, int format);
 int	ft_print_nbr(int n);

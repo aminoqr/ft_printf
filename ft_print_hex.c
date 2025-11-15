@@ -6,7 +6,7 @@
 /*   By: aasylbye <aasylbye@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 17:07:55 by aasylbye          #+#    #+#             */
-/*   Updated: 2025/10/17 21:45:45 by aasylbye         ###   ########.fr       */
+/*   Updated: 2025/10/19 17:40:40 by aasylbye         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,9 @@ int	hex_len(unsigned int n)
 	int	len;
 
 	len = 0;
-	while (n != 0)
+	if (n == 0)
+		len++;
+	while (n > 0)
 	{
 		n /= 16;
 		len++;
